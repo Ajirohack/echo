@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <style>
+    .box{fill:#F6F0E8;stroke:#2C2C2C;stroke-width:2;rx:10}
+    .text{font-family:'Inter',sans-serif;font-size:16px;fill:#2C2C2C}
+    .arrow{stroke:#2C2C2C;stroke-width:2;marker-end:url(#arrow)}
+  </style>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L8,3 L0,6" fill="#2C2C2C" />
+    </marker>
+  </defs>
+
+  <rect x="60" y="60" width="320" height="80" class="box" />
+  <text x="80" y="105" class="text">Open App (Logged In)</text>
+
+  <rect x="420" y="60" width="340" height="100" class="box" />
+  <text x="440" y="105" class="text">Dashboard</text>
+  <text x="440" y="130" class="text">- Recent requests</text>
+
+  <line x1="380" y1="100" x2="420" y2="100" class="arrow" />
+
+  <rect x="820" y="60" width="320" height="140" class="box" />
+  <text x="840" y="105" class="text">Quick Actions</text>
+  <text x="840" y="130" class="text">- New synthesize</text>
+  <text x="840" y="155" class="text">- Resume history</text>
+
+  <line x1="760" y1="120" x2="820" y2="120" class="arrow" />
+
+  <rect x="60" y="240" width="360" height="180" class="box" />
+  <text x="80" y="285" class="text">Synthesize Flow</text>
+  <text x="80" y="310" class="text">- Enter text</text>
+  <text x="80" y="335" class="text">- Select voice profile</text>
+  <text x="80" y="360" class="text">- Stream or batch</text>
+
+  <line x1="980" y1="140" x2="240" y2="240" class="arrow" />
+
+  <rect x="460" y="240" width="360" height="140" class="box" />
+  <text x="480" y="285" class="text">Playback Controls</text>
+  <text x="480" y="310" class="text">- Pause/Resume</text>
+  <text x="480" y="335" class="text">- Download</text>
+
+  <line x1="420" y1="320" x2="460" y2="320" class="arrow" />
+
+  <rect x="860" y="240" width="300" height="120" class="box" />
+  <text x="880" y="285" class="text">History & Re-synth</text>
+  <text x="880" y="310" class="text">- View logs</text>
+
+  <line x1="820" y1="300" x2="860" y2="300" class="arrow" />
+
+  <rect x="60" y="460" width="340" height="160" class="box" />
+  <text x="80" y="505" class="text">Manage Voices</text>
+  <text x="80" y="530" class="text">- Create/Edit profiles</text>
+  <text x="80" y="555" class="text">- Preview</text>
+
+  <line x1="760" y1="320" x2="200" y2="460" class="arrow" />
+
+  <rect x="460" y="480" width="360" height="120" class="box" />
+  <text x="480" y="525" class="text">Settings</text>
+  <text x="480" y="550" class="text">- Keys, theme</text>
+
+  <line x1="400" y1="540" x2="460" y2="540" class="arrow" />
+
+</svg>

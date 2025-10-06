@@ -1,0 +1,17 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "noEmit": true,
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./*"],
+      "@catalyst/design-system": ["../../catalyst-design-system/src/index.ts"],
+      "@catalyst/design-system/*": ["../../catalyst-design-system/src/*"]
+    }
+  },
+  "include": [
+    "./**/*"
+  ]
+}

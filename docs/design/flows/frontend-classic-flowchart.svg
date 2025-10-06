@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs>
+    <style><![CDATA[
+      .bg { fill: #F5EBDD; }
+      .ink { fill: #2E2A24; }
+      .stroke { stroke: #2E2A24; stroke-width: 2; fill: none; }
+      .node { fill: #FFFFFF; stroke: #2E2A24; stroke-width: 2; rx: 10; }
+      .term { fill: #2F6F6D; stroke: #2E2A24; stroke-width: 2; rx: 20; }
+      .decision { fill: #FFFFFF; stroke: #2E2A24; stroke-width: 2; }
+      .caption { font: 14px Inter, system-ui, sans-serif; fill: #2E2A24; }
+      .title { font: 24px "Playfair Display", serif; fill: #2E2A24; }
+    ]]></style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="10" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,3 L0,6 Z" fill="#2E2A24"></path>
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1200" height="800"/>
+  <text x="600" y="40" text-anchor="middle" class="title">Frontend Classic Flowchart</text>
+
+  <!-- Nodes -->
+  <rect class="term" x="60" y="80" width="200" height="50" rx="25"/>
+  <text class="caption" x="160" y="110" text-anchor="middle">App Start</text>
+
+  <rect class="node" x="330" y="70" width="220" height="70" rx="10"/>
+  <text class="caption" x="440" y="105" text-anchor="middle">Load Config + Theme</text>
+
+  <polygon class="decision" points="650,80 710,115 650,150 590,115"/>
+  <text class="caption" x="650" y="115" text-anchor="middle">Auth?</text>
+
+  <rect class="node" x="770" y="70" width="240" height="70" rx="10"/>
+  <text class="caption" x="890" y="105" text-anchor="middle">Login / Sign Up</text>
+
+  <rect class="node" x="60" y="220" width="240" height="70" rx="10"/>
+  <text class="caption" x="180" y="255" text-anchor="middle">Dashboard</text>
+
+  <rect class="node" x="360" y="220" width="240" height="70" rx="10"/>
+  <text class="caption" x="480" y="255" text-anchor="middle">Synthesize</text>
+
+  <rect class="node" x="660" y="220" width="240" height="70" rx="10"/>
+  <text class="caption" x="780" y="255" text-anchor="middle">Voices</text>
+
+  <rect class="node" x="960" y="220" width="240" height="70" rx="10"/>
+  <text class="caption" x="1080" y="255" text-anchor="middle">History</text>
+
+  <rect class="node" x="210" y="360" width="240" height="70" rx="10"/>
+  <text class="caption" x="330" y="395" text-anchor="middle">Analytics</text>
+
+  <rect class="node" x="510" y="360" width="240" height="70" rx="10"/>
+  <text class="caption" x="630" y="395" text-anchor="middle">Settings</text>
+
+  <rect class="term" x="810" y="360" width="240" height="70" rx="25"/>
+  <text class="caption" x="930" y="395" text-anchor="middle">Quit / Logout</text>
+
+  <!-- Connectors -->
+  <line class="stroke" x1="260" y1="105" x2="330" y2="105" marker-end="url(#arrow)"/>
+  <line class="stroke" x1="550" y1="105" x2="590" y2="105" marker-end="url(#arrow)"/>
+  <line class="stroke" x1="710" y1="105" x2="770" y2="105" marker-end="url(#arrow)"/>
+  <line class="stroke" x1="650" y1="150" x2="180" y2="220" marker-end="url(#arrow)"/>
+
+  <line class="stroke" x1="180" y1="290" x2="480" y2="220" marker-end="url(#arrow)"/>
+  <line class="stroke" x1="480" y1="290" x2="780" y2="220" marker-end="url(#arrow)"/>
+  <line class="stroke" x1="780" y1="290" x2="1080" y2="220" marker-end="url(#arrow)"/>
+
+  <line class="stroke" x1="480" y1="290" x2="630" y2="360" marker-end="url(#arrow)"/>
+  <line class="stroke" x1="780" y1="290" x2="930" y2="360" marker-end="url(#arrow)"/>
+
+  <!-- Notes -->
+  <text class="caption" x="360" y="460">Synthesize → POST /v1/tts; optional WS /v1/tts/stream</text>
+  <text class="caption" x="360" y="485">Voices → GET /v1/tts/voices; profiles CRUD</text>
+  <text class="caption" x="360" y="510">History → GET /v1/calls and analytics</text>
+  <text class="caption" x="360" y="535">Settings → Providers, Theme, Audio</text>
+</svg>

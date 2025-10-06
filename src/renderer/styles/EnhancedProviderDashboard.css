@@ -1,0 +1,35 @@
+/* Enhanced Provider Dashboard Styles */
+
+/* Health status colors */
+.health-value.healthy {
+  color: #28a745;
+}
+
+.health-value.degraded {
+  color: #ffc107;
+}
+
+.health-value.unhealthy {
+  color: #dc3545;
+}
+
+/* Alert severity colors */
+.alert-severity.low {
+  background-color: #17a2b8;
+}
+
+.alert-severity.medium {
+  background-color: #ffc107;
+}
+
+.alert-severity.high {
+  background-color: #fd7e14;
+}
+
+.alert-severity.critical {
+  background-color: #dc3545;
+}
+
+.alert-severity.default {
+  background-color: #6c757d;
+}

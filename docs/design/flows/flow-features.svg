@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+  <style>
+    .box{fill:#F6F0E8;stroke:#2C2C2C;stroke-width:2;rx:10}
+    .text{font-family:'Inter',sans-serif;font-size:16px;fill:#2C2C2C}
+    .arrow{stroke:#2C2C2C;stroke-width:2;marker-end:url(#arrow)}
+  </style>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L8,3 L0,6" fill="#2C2C2C" />
+    </marker>
+  </defs>
+
+  <rect x="60" y="60" width="280" height="80" class="box" />
+  <text x="80" y="105" class="text">Home / Dashboard</text>
+
+  <rect x="380" y="60" width="320" height="140" class="box" />
+  <text x="400" y="105" class="text">Synthesize</text>
+  <text x="400" y="130" class="text">- Text input</text>
+  <text x="400" y="155" class="text">- Voice selection</text>
+  <text x="400" y="180" class="text">- Stream/batch</text>
+
+  <line x1="340" y1="100" x2="380" y2="100" class="arrow" />
+
+  <rect x="740" y="60" width="320" height="140" class="box" />
+  <text x="760" y="105" class="text">Voices</text>
+  <text x="760" y="130" class="text">- Manage profiles</text>
+  <text x="760" y="155" class="text">- Preview voices</text>
+
+  <line x1="700" y1="120" x2="740" y2="120" class="arrow" />
+
+  <rect x="1080" y="60" width="260" height="120" class="box" />
+  <text x="1100" y="105" class="text">History</text>
+  <text x="1100" y="130" class="text">- Logs & analytics</text>
+
+  <line x1="1060" y1="120" x2="1080" y2="120" class="arrow" />
+
+  <rect x="60" y="260" width="320" height="160" class="box" />
+  <text x="80" y="305" class="text">Settings</text>
+  <text x="80" y="330" class="text">- API keys</text>
+  <text x="80" y="355" class="text">- Theme</text>
+  <text x="80" y="380" class="text">- Audio options</text>
+
+  <line x1="1220" y1="120" x2="240" y2="260" class="arrow" />
+
+  <rect x="420" y="260" width="360" height="160" class="box" />
+  <text x="440" y="305" class="text">Integrations</text>
+  <text x="440" y="330" class="text">- Telegram/WhatsApp</text>
+  <text x="440" y="355" class="text">- Webhooks</text>
+
+  <line x1="380" y1="340" x2="420" y2="340" class="arrow" />
+
+  <rect x="820" y="260" width="300" height="140" class="box" />
+  <text x="840" y="305" class="text">Analytics</text>
+  <text x="840" y="330" class="text">- Usage stats</text>
+
+  <line x1="780" y1="320" x2="820" y2="320" class="arrow" />
+
+  <rect x="60" y="480" width="360" height="160" class="box" />
+  <text x="80" y="525" class="text">Offline Mode</text>
+  <text x="80" y="550" class="text">- Local cache</text>
+  <text x="80" y="575" class="text">- Limited models</text>
+
+  <line x1="1100" y1="320" x2="240" y2="480" class="arrow" />
+
+  <rect x="460" y="500" width="360" height="120" class="box" />
+  <text x="480" y="545" class="text">Error Handling</text>
+  <text x="480" y="570" class="text">- Retry & fallback</text>
+
+  <line x1="420" y1="560" x2="460" y2="560" class="arrow" />
+
+</svg>
